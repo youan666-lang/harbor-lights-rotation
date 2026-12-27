@@ -18,7 +18,7 @@ const SLICE_BPS = 1400n; // 14% of equity per name
 const TRAIL = 0.94; // sell 6% under the best close since entry
 const STOP = 0.95; // or 5% under cost
 const MAX_HOLD_BARS = 8; // rotate stale names out so the book keeps trading
-const SLIPPAGE = 10_000;
+const SLIPPAGE = 10_000; // wide bound: the rotation, not the fill, is the decision
 
 interface Track {
   closes: number[];
